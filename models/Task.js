@@ -6,7 +6,8 @@ const taskSchema = new mongoose.Schema({
     required: true,
   },
   isCompleted: {
-    type: String,
+    // I changed the isCompleted type from string to boolean because task completion should be true/false not text
+    type: Boolean,
     default: "false",
   },
 });
